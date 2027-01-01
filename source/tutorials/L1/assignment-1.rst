@@ -2,7 +2,7 @@ Tasks
 ==========
 
 .. important::
-    Please complete this assignment **by the end of January 20 (06:00 pm on 20 January 2025)**.
+    Please complete this assignment **by the end of January 17 (06:00 pm on 17 January 2027)**.
 
 The assignment for this week has three parts.
 First, you will **set up your Python Environment and GitHub account**.
@@ -13,7 +13,7 @@ Finally, you will **cook up some Python** using the skills you learned during th
 Part 1 - Python Environment Setup and GitHub Account Creation
 -------------------------------------------------------------
 
-1. Install Anaconda (Or VS Code ): Follow the provided tutorial steps to install Anaconda (Or VS Code) on your computer. Ensure it's successfully installed and set up according to the tutorial guidelines.
+1. Install VS Code (Or Anaconda): Follow the provided tutorial steps to install VS Code (Or Anaconda) on your computer. Ensure it's successfully installed and set up according to the tutorial guidelines.
 
 2. Create a GitHub Account: Head over to GitHub's website and sign up for a new account if you haven't already. Fill in the necessary details and create your account.
 
