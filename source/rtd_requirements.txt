@@ -1,5 +1,6 @@
 jupyter-book
 sphinx
+sphinx-thebe
 sphinx-book-theme
 jupyter-sphinx
 pydata-sphinx-theme
