@@ -19,13 +19,13 @@
 
 # -- Project information -----------------------------------------------------
 
-project = "ENGO645/537-Lab-2025"
-author = "Reza Safarzadeh"
+project = "ENGO645/537-Lab-2027"
+author = "Reza Safarzadeh, Apratim Sen"
 
 # The short X.Y version
-version = "2025"
+version = "2027"
 # The full version, including alpha/beta/rc tags
-release = "ENGO645/537-Labs-2025"
+release = "ENGO645/537-Labs-2027"
 
 # Set documentation language
 language="en"
@@ -41,7 +41,7 @@ extensions = [
     "sphinx.ext.todo",
     "sphinx_thebe",
     # "sphinxcontrib.googleanalytics",
-    "sphinxcontrib.youtube",
+    # "sphinxcontrib.youtube",
     "IPython.sphinxext.ipython_console_highlighting",
     "IPython.sphinxext.ipython_directive",
     "myst_nb",
@@ -107,7 +107,8 @@ html_title = ""
 
 html_theme_options = {
     # "external_links": [],
-    "repository_url": "https://github.com/safarzadeh-reza/Spatial_Data_Mining_Winter2025/",
+    "repository_url": "https://github.com/Cyberstrings/Spatial_Data_Mining" 
+    #"repository_url": "https://github.com/safarzadeh-reza/Spatial_Data_Mining_Winter2025/",
     "repository_branch": "master",
     "path_to_docs": "source/",
     # "twitter_url": "https://twitter.com/pythongis",
@@ -149,8 +150,10 @@ html_context = {
     "display_github": True,
     # Set the following variables to generate the resulting github URL for each page.
     # Format Template: https://{{ github_host|default("github.com") }}/{{ github_user }}/{{ github_repo }}/blob/{{ github_version }}{{ conf_py_path }}{{ pagename }}{{ suffix }}
-    "github_user": "safarzadeh-reza",
-    "github_repo": "Spatial_Data_Mining_Winter2025",
+    # "github_user": "safarzadeh-reza",
+    "github_user": "Cyberstrings",
+    # "github_repo": "Spatial_Data_Mining_Winter2025",
+    "github_repo": "Spatial_Data_Mining",
     "github_version": "master/",
     "conf_py_path": "/source/",
 }
@@ -192,7 +195,7 @@ latex_documents = [
         master_doc,
         "engo645.tex",
         "engo645 Documentation",
-        "R. Safarzadeh",
+        "R. Safarzadeh, A. Sen",
         "manual",
     ),
 ]
