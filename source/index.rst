@@ -3,7 +3,7 @@
 .. image:: img/banner/logo_3.png
     :class: dark-light
 
-Welcome to Spatial Data Mining Lab 2025!
+Welcome to Spatial Data Mining Lab 2027!
 ========================================
 
 
@@ -88,11 +88,11 @@ Here’s how the grading works for each lab:
 .. note::
     **Assignment Deadlines**: 
     Make sure to submit your assignments on time. Generally, assignments are due within two weeks (we'll let you know the exact date and time for each assignment). 
-    If you need a bit more time, no worries! **Late submissions**:
+    **Late submissions**:
 
-    - **Within 24 hours**: 10% penalty 
+    - **Within 24 hours**: 10% penalty, you will be marked out of 90. 
   
-    - **Within 48 hours**: 20% penalty 
+    - **Within 48 hours**: 20% penalty, you will be marked out of 80.
   
     - **After 48 hours**: Sorry, no more submissions accepted, and you'll lose the marks for that assignment.
   
@@ -105,26 +105,26 @@ Here’s how the grading works for each lab:
 Lab Timeline
 ------------
 
-Our labs will run for 13 weeks, starting on **January 14, 2025**, and spanning the entire winter semester. New material will be posted bi-weekly, keeping our learning experience dynamic and engaging.
+Our labs will start from **January 11, 2027**, and spanning the entire winter semester. New material will be posted bi-weekly, keeping our learning experience dynamic and engaging.
 
 Here’s a preview of the topics we’ll cover:
 
 
-+-------------+--------------------------------------------+
-| Assignment  | Topic                                      |
-+=======+==================================================+
-| **0** | (kick-off) Installing Python + Setting up GitHub |
-+-------+--------------------------------------------------+
-| **1** | Data preparation with pandas and Visualization   |
-+-------+--------------------------------------------------+
-| **2** | Market Basket Analysis, Frequent Pattern Mining  |
-+-------+--------------------------------------------------+
-| **3** | Classification and Spatial Analysis              |
-+-------+--------------------------------------------------+
-| **4** | Spatial Clustering                               |
-+-------+--------------------------------------------------+
-| **5** | (Optional) Spatial-Temporal Trajectory Mining    |
-+-------+--------------------------------------------------+
++-------------+------------+--------------------------------------------+
+| Assignment  | Start Date | Topic                                      |
++=============+============+============================================+
+| **0** | 11 Jan | (Kick-off) Installing Python + Setting up GitHub     |
++-------+--------+------------------------------------------------------+
+| **1** | 18 Jan | Data preparation with pandas and Visualization       |
++-------+--------+------------------------------------------------------+
+| **2** | 01 Feb | Market Basket Analysis, Frequent Pattern Mining      |
++-------+--------+------------------------------------------------------+
+| **3** | 22 Feb | Classification and Spatial Analysis                  |
++-------+--------+------------------------------------------------------+
+| **4** | 08 Mar | Spatial Clustering                                   |
++-------+--------+------------------------------------------------------+
+| **5** | 05 Apr | (Optional) Spatial-Temporal Trajectory Mining        |
++-------+--------+------------------------------------------------------+
 
 .. toctree::
     :maxdepth: 2
