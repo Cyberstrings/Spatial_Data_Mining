@@ -107,7 +107,7 @@ html_title = ""
 
 html_theme_options = {
     # "external_links": [],
-    "repository_url": "https://github.com/Cyberstrings/Spatial_Data_Mining" 
+    "repository_url": "https://github.com/Cyberstrings/Spatial_Data_Mining",
     #"repository_url": "https://github.com/safarzadeh-reza/Spatial_Data_Mining_Winter2025/",
     "repository_branch": "master",
     "path_to_docs": "source/",
