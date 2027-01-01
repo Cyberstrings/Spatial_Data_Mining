@@ -109,22 +109,21 @@ Our labs will start from **January 11, 2027**, and spanning the entire winter se
 
 Here’s a preview of the topics we’ll cover:
 
-
-+-------------+------------+--------------------------------------------+
-| Assignment  | Start Date | Topic                                      |
-+=============+============+============================================+
-| **0** | 11 Jan | (Kick-off) Installing Python + Setting up GitHub     |
-+-------+--------+------------------------------------------------------+
-| **1** | 18 Jan | Data preparation with pandas and Visualization       |
-+-------+--------+------------------------------------------------------+
-| **2** | 01 Feb | Market Basket Analysis, Frequent Pattern Mining      |
-+-------+--------+------------------------------------------------------+
-| **3** | 22 Feb | Classification and Spatial Analysis                  |
-+-------+--------+------------------------------------------------------+
-| **4** | 08 Mar | Spatial Clustering                                   |
-+-------+--------+------------------------------------------------------+
-| **5** | 05 Apr | (Optional) Spatial-Temporal Trajectory Mining        |
-+-------+--------+------------------------------------------------------+
++------------+------------+--------------------------------------------+
+| Assignment | Start Date | Topic                                      |
++============+============+============================================+
+| **0** | 11 Jan | (Kick-off) Installing Python + Setting up GitHub    |
++-------+--------+-----------------------------------------------------+
+| **1** | 18 Jan | Data preparation with pandas and Visualization      |
++-------+--------+-----------------------------------------------------+
+| **2** | 01 Feb | Market Basket Analysis, Frequent Pattern Mining     |
++-------+--------+-----------------------------------------------------+
+| **3** | 22 Feb | Classification and Spatial Analysis                 |
++-------+--------+-----------------------------------------------------+
+| **4** | 08 Mar | Spatial Clustering                                  |
++-------+--------+-----------------------------------------------------+
+| **5** | 05 Apr | (Optional) Spatial-Temporal Trajectory Mining       |
++-------+--------+-----------------------------------------------------+
 
 .. toctree::
     :maxdepth: 2
